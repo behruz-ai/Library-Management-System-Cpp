@@ -1,0 +1,11 @@
+107|Brave New World|Aldous Huxley|1932|5
+101|The Great Gatsby|F. Scott Fitzgerald|1925|4
+109|Crime and Punishment|Fyodor Dostoevsky|1866|2
+103|1984|George Orwell|1949|3
+102|To Kill a Mockingbird|Harper Lee|1960|4
+106|Moby Dick|Herman Melville|1851|3
+105|The Catcher in the Rye|J.D. Salinger|1951|2
+108|The Hobbit|J.R.R. Tolkien|1937|3
+111|Robin Hood|James Bond|1990|7
+104|Pride and Prejudice|Jane Austen|1813|6
+110|War and Peace|Leo Tolstoy|1869|3
